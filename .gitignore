@@ -1,3 +1,15 @@
+# Carpetas generadas por colcon
 build/
 install/
 log/
+
+# Archivos de Python y temporales
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+
+# Rosbags pesados
+*_bag/
+*.mcap
+*.db3
